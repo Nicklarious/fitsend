@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>FitSend</title>
+  <style>
+    body { font: 13px/1.4 -apple-system, system-ui, sans-serif; margin: 16px; width: 280px; color: #1c2430; }
+    h1 { font-size: 16px; margin: 0 0 8px; }
+    p { margin: 0 0 10px; color: #445; }
+    label { display: block; margin: 12px 0 6px; }
+    input { width: 72px; }
+    .ok { color: #2a8a78; min-height: 1.2em; }
+  </style>
+</head>
+<body>
+  <h1>FitSend</h1>
+  <p>Not a drop app. It checks a file when you attach it. Gmail, Outlook, and Discord caps are built in.</p>
+  <label>Other sites cap (MB)
+    <input id="customMB" type="number" min="0.1" step="0.1" value="19">
+  </label>
+  <p class="ok" id="saved"></p>
+  <script src="options.js"></script>
+</body>
+</html>
